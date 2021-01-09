@@ -101,7 +101,7 @@ SG90_2   |  27 |   2 | GPIO. 2 |   IN | 0 | 13 || 14 |   |      | 0v      |     
 GND      |     |     |      0v |      |   | 25 || 26 | 1 | OUT  | CE1     | 11  | 7   |
          |   0 |  30 |   SDA.0 |   IN | 1 | 27 || 28 | 1 | IN   | SCL.0   | 31  | 1   |
 SW Red   |   5 |  21 | GPIO.21 |   IN | 1 | 29 || 30 |   |      | 0v      |     |     | GND
-SW Blue  |   6 |  22 | GPIO.22 |   IN | 1 | 31 || 32 | 0 | IN   | GPIO.26 | 26  | 12  | SG90(PWM)
+SW Blue  |   6 |  22 | GPIO.22 |   IN | 1 | 31 || 32 | 0 | IN   | GPIO.26 | 26  | 12  | 
 mdrv-BIN1|  13 |  23 | GPIO.23 |   IN | 0 | 33 || 34 |   |      | 0v      |     |     | GND
          |  19 |  24 | GPIO.24 |   IN | 0 | 35 || 36 | 0 | IN   | GPIO.27 | 27  | 16  | LED Red
          |  26 |  25 | GPIO.25 |   IN | 0 | 37 || 38 | 0 | IN   | GPIO.28 | 28  | 20  | LED Blue
@@ -290,7 +290,7 @@ git clone https://github.com/adafruit/Adafruit_CircuitPython_SSD1306
 ### サンプルコードを動かしてみる
 
 ```
-(env_kota_handson) $ git clone https://github.com/adafruit/Adafruit_CircuitPython_SSD1306
+(env_pim) $ git clone https://github.com/adafruit/Adafruit_CircuitPython_SSD1306
 ```
 
 - ssd1306 - 128x64用にコードを修正する
