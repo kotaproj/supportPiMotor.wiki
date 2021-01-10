@@ -457,6 +457,15 @@ hum :  17.63 ％
 - サーボモータ(SG90)の使い方について
 
 
+>>>
+>>> #init
+... servo.start(0.0)
+>>>
+>>>
+>>> servo.ChangeDutyCycle(7.25)
+>>> GPIO.cleanup()
+
+
 ## 回路図
 
 ![image](https://user-images.githubusercontent.com/59393206/104095272-52796380-52d9-11eb-8712-c6d983385f8b.png)
