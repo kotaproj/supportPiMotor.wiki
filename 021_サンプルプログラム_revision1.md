@@ -21,8 +21,17 @@
 
 本サンプルプログラムは、以下の環境で確認している
 
-- モデル
-  - RaspberryPi4
+## RaspberryPi Zero WH
+
+- OS
+  - Raspberry Pi OS (32-bit)
+    - with desktop and recommended software
+    - Linux raspberrypi1 5.4.51+ #1326 Fri Jul 17 10:39:45 BST 2020 armv6l GNU/Linux
+- Python
+  - Python 3.7.3 (default, Dec 20 2019, 18:57:59)
+
+## RaspberryPi4
+
 - OS
   - Raspberry Pi OS (32-bit)
     - with desktop and recommended software
