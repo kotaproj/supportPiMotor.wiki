@@ -588,28 +588,22 @@ if __name__ == "__main__":
 
 
 ```python
-from gpiozero import Motor
-from time import sleep
-from gpiozero.pins.pigpio import PiGPIOFactory
+import RPi.GPIO as GPIO
+import time
 
-# DCモータのピン設定
+# LEDのピン設定
 PIN_AIN1 = 18
 PIN_AIN2 = 23
 
-dcm_pins = {
-    "left_forward": PIN_AIN2,
-    "left_backward": PIN_AIN1,
-}
+# BCM指定, 各ピンを出力に設定
+GPIO.setmode(GPIO.BCM)  
+GPIO.setup(PIN_AIN1, GPIO.OUT)
+GPIO.setup(PIN_AIN2, GPIO.OUT)
 
-factory = PiGPIOFactory()
-motor_left = Motor( forward=dcm_pins["left_forward"],
-                    backward=dcm_pins["left_backward"],
-                    pin_factory=factory)
-
-
-motor_left.forward()
-motor_left.stop()
-motor_left.backward()
+GPIO.output(PIN_AIN1, GPIO.HIGH)
+GPIO.output(PIN_AIN2, GPIO.HIGH)
+GPIO.output(PIN_AIN1, GPIO.LOW)
+GPIO.output(PIN_AIN2, GPIO.LOW)
 
 ```
 
