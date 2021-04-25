@@ -605,6 +605,12 @@ factory = PiGPIOFactory()
 motor_left = Motor( forward=dcm_pins["left_forward"],
                     backward=dcm_pins["left_backward"],
                     pin_factory=factory)
+
+
+motor_left.forward()
+motor_left.stop()
+motor_left.backward()
+
 ```
 
 
