@@ -584,3 +584,29 @@ if __name__ == "__main__":
 
 ```
 
+
+
+
+```python
+from gpiozero import Motor
+from time import sleep
+from gpiozero.pins.pigpio import PiGPIOFactory
+
+# DCモータのピン設定
+PIN_AIN1 = 18
+PIN_AIN2 = 23
+
+dcm_pins = {
+    "left_forward": PIN_AIN2,
+    "left_backward": PIN_AIN1,
+}
+
+factory = PiGPIOFactory()
+motor_left = Motor( forward=dcm_pins["left_forward"],
+                    backward=dcm_pins["left_backward"],
+                    pin_factory=factory)
+```
+
+
+
+
